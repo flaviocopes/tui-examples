@@ -1,0 +1,16 @@
+{
+  "name": "tui-examples",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Eight real TypeScript TUI apps generated via prompts using Vercel Labs' tui and compiled to native binaries with scriptc.",
+  "scripts": {
+    "build:all": "mkdir -p bin && for f in apps/*.ts; do name=$(basename \"$f\" .ts); npx scriptc build \"$f\" --strip -o \"bin/$name\"; done"
+  },
+  "dependencies": {
+    "tui": "^0.2.1"
+  },
+  "devDependencies": {
+    "scriptc": "^0.5.0"
+  }
+}

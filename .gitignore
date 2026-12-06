@@ -1,0 +1,4 @@
+node_modules/
+bin/
+*.ll
+.DS_Store
